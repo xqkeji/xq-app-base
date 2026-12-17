@@ -7,7 +7,7 @@ class Desc extends TextArea
     protected $text = '描述';
     protected $attrs = [
         'class' => 'form-control',
-        'rows' => '8',
+        'rows' => '3',
         'cols' => '30',
     ];
     protected $filters = ['string'];
