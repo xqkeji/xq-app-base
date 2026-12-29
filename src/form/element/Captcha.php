@@ -13,6 +13,9 @@ use xqkeji\App;
 class Captcha extends Vary
 {
 	protected $name='captcha';
+	// 校验消息里的字段名取的是元素的 $text（框架 AbstractValidator::prepareLabel 不查语言文件），
+	// 空串就回落成英文元素名。Vary 的 renderElement 只渲染内层元素，这里不会多出一行标题。
+	protected $text='验证码';
 	protected function pick() : array
 	{
 		$type = (int) App::c("admin_config", "captcha_type", 1);

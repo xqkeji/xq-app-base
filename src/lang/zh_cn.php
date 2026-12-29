@@ -201,4 +201,8 @@ return [
 	'verification token does not match this captcha type, please verify again' => '验证令牌与本次验证码类型不符，请重新验证',
 	'verification token expired, please verify again' => '验证令牌已过期，请重新验证',
 	'verification token not found, please verify again' => '验证令牌不存在，请重新验证',
+	'invalid definition' => '定义无效',
+	'table' => '表格',
+	'the category is not found' => '没有找到分类',
+	'the params is error!' => '参数错误!',
 ];
